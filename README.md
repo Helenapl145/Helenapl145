@@ -2,10 +2,13 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Analista%20de%20Dados%20%7C%20Dev%20Web-000000?style=for-the-badge&logoColor=white" />
 </p>
-<p>Sou formada em análise e desenvolvimento de sistema e atualmente estou tendo maior experiência em análise de dados a partir
-da utilização de SQL e ferramentas de BI com processo de ETL. Além disso, tenho conhecimento no desenvolvimento
-WEB com a utilização de JS, HTML e entre outras tecnologias.
-</p>
+<p>Olá, pessoal! 
+
+Sou Helena Lima, formada em Analise e Desenvolvimento de Sistemas com pós graduação em Ciência de Dados e Inteligência Artificial o que me proporciona uma gama de conhecimento na análise de dados, área que atualmente atuo como analista de dados. Por isso, realizo processos de tratamento e estruturação de dados para a construção de visões analíticas a fins de ajudar na tomada de decisão estratégica e operacional.  
+
+No meu dia a dia, utilizo da ferramenta do GoodData para as construções dos dashboards com insights para a toda a empresa em diferentes setores como Comercial, Logístico, Financeiro e Compras. Também utilizo os fundamentos do SQL e da modelagem para realizar toda a tratativa necessária nos dados, trazendo confiança e segurança para as informações. 
+
+Além disso, tenho conhecimento na área de desenvolvimento WEB utilizando das tecnologias base com o JavaScript, HTML e CSS, mas também utilizando de outras tecnologias e hoje principalmente usado a IA como aliada do desenvolvimento das aplicações algo que traz maior agilidade para o processo de construção. </p>
 
 ### 💻 Tecnologias que utilizo:
 
@@ -19,13 +22,10 @@ WEB com a utilização de JS, HTML e entre outras tecnologias.
  
 </div>
 <br>
-<div align="center">
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=helenapl145&layout=compact&theme=radical)
-</div>
 
 ### 📫 Contato:
-<p>Se você quiser trocar ideias, colaborar em projetos, ou tiver uma oportunidade que combine com meu perfil, fique à vontade para entrar em contato. Estou sempre aberta a novos desafios e conexões!</p>
+<p>Se você quiser trocar ideias, colaborar em projetos, ou tiver uma oportunidade que combine com meu perfil, fique à vontade para entrar em contato e dá uma olhadinha nos meus repositórios. Estou sempre aberta a novos desafios!
+</p>
 <br>
 <div style="display: flex; align-items: center; gap: 10px;">
   <a href="https://www.linkedin.com/in/seu-usuario-linkedin](https://www.linkedin.com/in/helena-lima-9269971b4/" target="_blank">
